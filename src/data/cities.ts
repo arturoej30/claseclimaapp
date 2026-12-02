@@ -14,4 +14,19 @@ export const FIXED_CITIES: City[] = [
     { id: 'tokio', name: 'Tokio', country: 'JP' },
   ];
 
-  
+  export interface MockWeather
+  {
+    temperature: number;
+    description: string;
+    icon: string;
+  }
+
+  export const MOCK_WEATHER: Record<string, MockWeather> = {
+    madrid: { temperature: 20, description: 'soleado', icon: 'sun' },
+    londres: { temperature: 18, description: 'nublado', icon: 'cloud' },
+    paris: { temperature: 16, description: 'lluvioso', icon: 'rain' },
+    'nueva-york': { temperature: 14, description: 'tormenta', icon: 'storm' },
+    tokio: { temperature: 12, description: 'nevado', icon: 'snow' },
+  };
+
+

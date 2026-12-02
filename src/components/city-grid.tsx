@@ -1,5 +1,5 @@
 import CityCard from './city-card';
-import { FIXED_CITIES } from '@/data/cities';
+import { FIXED_CITIES, MOCK_WEATHER } from '@/data/cities';
 
 
 export default function CityGrid() {
@@ -10,7 +10,7 @@ export default function CityGrid() {
           key={city.id}
           city={city}
           country={city.country}
-          /*weather={MOCK_WEATHER[city.id]}*/
+          weather={MOCK_WEATHER [city.id]}
         />
       ))}
     </div>
