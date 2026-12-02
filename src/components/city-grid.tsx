@@ -1,4 +1,5 @@
 import CityCard from './city-card';
+import { FIXED_CITIES } from '@/data/cities';
 
 
 export default function CityGrid() {

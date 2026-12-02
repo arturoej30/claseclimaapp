@@ -5,6 +5,7 @@ export default function AcercaPage() {
 
 
   
+  
   return (
     <section className="max-w-none">
       <h1 className="text-2xl font-bold text-slate-900">
