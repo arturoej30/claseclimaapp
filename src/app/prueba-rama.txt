@@ -1,0 +1,2 @@
+Estoy trabajando en la rama Funcionalidad1.
+Esta modificación no debe aparecer en main todavía.
