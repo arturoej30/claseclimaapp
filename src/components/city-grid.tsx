@@ -7,7 +7,7 @@ export default function CityGrid() {
     <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {FIXED_CITIES.map((city) => (
         <CityCard
-          key={city.id}
+          key={city.id}  // OBLIGATORIO PARA DIFERENCIAR  0.28 CLASE 30 nov
           city={city}
           country={city.country}
           weather={MOCK_WEATHER [city.id]}

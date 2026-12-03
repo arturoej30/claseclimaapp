@@ -5,7 +5,6 @@ import type { City, MockWeather } from "@/data/cities";
 recibimos del padre y que vamos a usar en el componente, lo va a renderizar .*/
 interface CityCardProps {
     city: City;
-    country: string;
     weather: MockWeather;
   }
   
@@ -21,9 +20,19 @@ interface CityCardProps {
           </div>
   
           <span className="text-3xl" aria-hidden="true">
+        
           {weather.icon}
           </span>
         </div>
+          <p className= "mt-4 text-4xl font bold text-slate-900">
+            {weather.temperature}
+            </p>
+
+
+
+
+
+
       </article>
     );
   }
